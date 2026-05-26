@@ -4,7 +4,7 @@ import Main from './components/main/Main'
 
 const App = () => {
   return (
-    <div className='flex h-screen bg-white text-gray-900 overflow-hidden'>
+    <div className='flex h-screen bg-[#0d0f14] text-white overflow-hidden'>
       <SideBar />
       <Main />
     </div>
